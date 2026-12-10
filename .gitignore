@@ -1,0 +1,8 @@
+data/
+models/
+*.csv
+*.pt
+*.bin
+*.safetensors
+__pycache__/
+.ipynb_checkpoints/
